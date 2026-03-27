@@ -1,0 +1,11 @@
+# Minimal pipeline for a repo with only README
+trigger:
+  - main   # Run on every push to main branch
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+steps:
+- checkout: self
+- script: echo "Pipeline triggered successfully for README-only repo!"
+  displayName: 'Verify Pipeline'
